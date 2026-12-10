@@ -1,6 +1,6 @@
 document.addEventListener('DOMContentLoaded', function () {
   const resultadosDiv = document.getElementById('resultadosRecomendaciones');
-  const GUIA_PORTAL_PDF = "guia_acceso_portal.pdf"; // PDF con el camino para acceder al portal (mismo directorio que ver_recomendaciones.html)
+  const GUIA_PORTAL_PDF = "guia_acceso_portal.html"; // PDF con el camino para acceder al portal (mismo directorio que ver_recomendaciones.html)
 
   const GRUPOS = [
     {
@@ -250,7 +250,7 @@ document.addEventListener('DOMContentLoaded', function () {
         <h3>Tus resultados completos</h3>
         <p>Cuando finalice todo su Día Preventivo y luego del cierre con el médico, usted dispondrá de <b>todos sus resultados y las recomendaciones del equipo profesional</b> en su portal personal.</p>
         <a href="${GUIA_PORTAL_PDF}" target="_blank" rel="noopener" class="btn-portal">
-          <i class="fas fa-file-pdf"></i> Cómo acceder a mi portal (PDF)
+          <i class="fas fa-route"></i> Cómo acceder a mi portal
         </a>
       </div>`;
 
